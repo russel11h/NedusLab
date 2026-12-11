@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+scikit-learn
+numpy
+httpx
+python-dotenv
+sentence-transformers
+faiss-cpu

@@ -1,0 +1,20 @@
+{
+"1.5.1":"Workflow flowchart: Define problem > Collect & clean data > Engineer features > Train model > Evaluate on validation set > Final test set check > Deploy & monitor. 'Tune hyperparameters' loops from evaluation back to training; 'new data' loops from deployment back to data collection.",
+"2.2.1":"Left: Gaussian densities (mu=0,sigma=1), (mu=0,sigma=2), (mu=2,sigma=0.7); the sigma=0.7 curve is tallest, sigma=2 is flattest. Right: elliptical contours of a bivariate Gaussian, correlation rho=0.7.",
+"2.3.1":"Gradient descent on a narrow valley. Learning rate eta=0.1 converges smoothly to the minimum; eta=0.6 zig-zags across the valley.",
+"3.2.1":"Scatter of 30 observations with least-squares line y = 1.91x + 3.43; dotted segments are residuals.",
+"3.3.1":"Polynomial fits to 15 noisy points of a wave: degree 1 underfits, degree 3 is a good fit, degree 12 overfits.",
+"3.4.1":"Error against model complexity: bias squared falls, variance rises, expected test error is U-shaped with its minimum (sweet spot) in between; irreducible noise is a flat line.",
+"4.1.1":"Left: sigmoid curve, value 0.5 at z=0. Right: logistic regression probabilities for two point groups; black line is the decision boundary at probability 0.5.",
+"5.2.1":"Five-fold cross-validation: five rounds, each with a different validation fold; the score is the average of five scores.",
+"5.3.1":"ROC curves on the same test data: logistic regression AUC=0.86, k-NN (k=15) AUC=0.95, dashed diagonal is random guessing.",
+"5.5.1":"Training and validation loss over 100 epochs. Early stop line at about epoch 76; after it validation loss rises while training loss keeps falling.",
+"6.1.1":"k-NN decision regions on two crescents: k=1 overfits, k=15 is balanced, k=75 oversmooths.",
+"7.1.1":"Loan approval decision tree. Root: Income above 40k? If NO: Has guarantor? guarantor yes = Approve, no = Reject. If income above 40k YES: Debt ratio above 0.45? yes (above 0.45) = Reject, no = Approve.",
+"7.1.2":"Impurity against proportion p of class 1: entropy (bits), Gini x2 and misclassification all peak at p=0.5 and are zero at 0 and 1. Peaks: entropy 1.0, Gini x2 1.0, misclassification 0.5.",
+"7.3.1":"Left: linear SVM maximum-margin boundary with dashed margins and three circled support vectors. Right: RBF kernel SVM curved boundary between two crescents.",
+"8.1.1":"Fully connected network: 3 inputs, two hidden layers of 4 units, 2 outputs; 46 parameters including biases.",
+"8.2.1":"Activation curves for z from -4 to 4: sigmoid (0 to 1), tanh (-1 to 1), ReLU (zero for negatives, identity for positives), leaky ReLU (small negative slope).",
+"9.1.1":"k-means with three clusters after 1, 2 and 10 iterations; centroids (crosses) move from a poor start to the true groups.",
+"9.3.1":"Left: principal directions PC1 (long, along the spread) and PC2 (short, perpendicular). Right: scree plot of 8x8 digit images; cumulative variance reaches 90% at about 20 of 64 components."
+}
