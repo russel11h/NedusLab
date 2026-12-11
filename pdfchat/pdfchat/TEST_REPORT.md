@@ -5,7 +5,7 @@ Questions and expected keywords: `tests.json` (4 text, 4 table, 4 figure, 5 calc
 After fixing the chunk ID parsing and retry logic in `app.py`, `python evaluate.py` scored **19/22** on the automated keyword check, and **20/22** when I read through every answer manually (the ridge regression answer was right and cited Table 3.5.1, but the script's simple string check expected the word `"lasso"` to show up).
 
 | Category | Keyword Check | Manual Review | Notes |
-| :--- | :---: | :---: | :--- |
+| 
 | **Text** | 3 / 4 | 4 / 4 | Data leakage, data drift, and bootstrap sample all passed with the right page numbers. Ridge regression answered `"No, ridge regression does not set weights to exactly zero"` (Table 3.5.1, p. 18), which is accurate even though `evaluate.py`'s keyword filter looked for `"lasso"`. |
 | **Table** | 4 / 4 | 4 / 4 | All four table lookups passed (Table A.1.1, Table 3.5.1, Table 8.2.1, Table 6.2.1) with exact values and page numbers. |
 | **Figure** | 4 / 4 | 4 / 4 | Both loan decision tree paths (Figure 7.1.1, p. 33), the k-NN ROC AUC (`0.95`, Figure 5.3.1, p. 27), and the neural network parameter count (`46`, Figure 8.1.1, p. 39) passed. |
